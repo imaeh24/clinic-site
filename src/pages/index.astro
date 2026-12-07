@@ -1,16 +1,31 @@
 ---
+import "../styles/global.css"
 ---
+<!doctype html>
 
 <html lang="en">
 	<head>
 		<meta charset="utf-8" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<title>Clinic Name | Test</title>
 	</head>
 	<body>
-		<h1>Astro</h1>
+		<section class="bg-sand px-6 py-16 text-center">
+			<h1 class="text-4xl font-bold text-dark">
+        		Tailwind is working
+      		</h1>
+			<p class="mt-4 text-ink-muted">
+        		If this section has a warm sand background, the colors are set up correctly.
+      		</p>
+			<p class="mt-2 font-semibold text-accent">
+        		Accepting new patients
+      		</p>
+			 <a href="#" class="mt-8 inline-block rounded-lg bg-primary px-6 py-3 text-white no-underline hover:bg-primary-hover">
+        		Book a visit
+      		</a>
+		</section>
 	</body>
 </html>

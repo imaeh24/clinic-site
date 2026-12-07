@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #0B5F58; /* primary color mainly used for buttons and links */
+    --color-primary-hover: #0A5650; /* color for when mouse hovers over primary */
+    --color-dark: #123C3A; /* darker color used for headings and footers */
+    --color-sand: #F6F1E9; /* secondary background color */
+    --color-accent: #A04824; /* small highlight color like messages or phone numbers */
+    --color-ink: #1F2A2A; /* main body text color */
+    --color-ink-muted: #4A5654; /* secondary text like last updates */
+}
+
+html {
+    font-size: 112.5%; /* upped for the elderly */
+}
+
+body {
+    color: var(--color-ink);
+    line-height: 1.6; /* slightly more spacing for better readability */
+}
+
+a { /* underlined links */
+    text-decoration: underline;
+    text-underline-offset: 0.15em; /* lowers underline to make text a bit more clear and doesnt cross hanging letters */
+}
+
+:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
+}
